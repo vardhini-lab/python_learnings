@@ -1,0 +1,10 @@
+# print("hello")
+# print(5**2)
+# a=1
+# print(a)
+# a=a+1
+# print(a)
+# a=input()
+# print(a)
+# print(type(a))
+# a=2
